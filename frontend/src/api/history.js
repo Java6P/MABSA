@@ -1,7 +1,7 @@
 import request from '@/utils/request'
 
 export function listHistory(params) {
-  return request.get('/history/list', { params })
+  return request.get('/history', { params })
 }
 
 export function getRecord(id) {
